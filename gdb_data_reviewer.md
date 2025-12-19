@@ -46,6 +46,13 @@ ROOT_DIR
 ROOT_DIR: ที่เก็บ GDB ทั้งหมด ภายในควรกำหนดโครงสร้างโฟลเดอร์ให้เหมือนกัน 
 ใช้ขีดกลาง "-" หรือ ขีดล่าง "_" คั่นระหว่างรหัสจังหวัดกับชื่อจังหวัด (เพราะง่ายต่อการแยกชื่อจังหวัดตอนทำรายงาน)
 
+## วิธีการใช้งาน
+1. ดาวน์โหลดสคริปต์  [gdb_data_reviewer.py](https://github.com/ApiratRepublic/PVSD/blob/main/gdb_data_reviewer.py)
+2. แก้ไข Path ที่จำเป็นในสคริปต์ให้เรียบร้อย
+3. เปิด Python Command Prompt (คลิกที่เมนู หรือ search)
+4. พิมพ์ python ต่อด้วย full path ที่เก็บสคริปต์ ตัวอย่าง python D:\ApiratRepublic\WarRoom\gdb_data_reviewer.py
+
+
 ## Version History
 
 ### 1.0.2
